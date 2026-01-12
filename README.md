@@ -219,7 +219,9 @@ flutter devices
 
 ## 📄 라이선스
 
-This project is private and not licensed for public use.
+이 프로젝트는 [MIT 라이선스](./LICENSE)로 배포됩니다.
+
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 
 ---
 
